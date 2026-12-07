@@ -999,9 +999,9 @@ Liavar cuenta con una escritura propia, **Ravuniv**, diseñada después de la gr
 
 > **Beta:** la lámina es la referencia vigente, pero el sistema no se considera canónico. El uso continuo, las variantes y la adaptación a soportes físicos siguen abiertos (ver Apéndice B).
 
-![Lámina completa de Aura Script v4.0](escritura/aura_script_v4.svg)
+![Lámina completa de Ravuniv v4.0](escritura/Ravuniv_script_v4.svg)
 
-![Muestra caligráfica en Aura Script](escritura/aura_ejemplo.svg)
+![Muestra caligráfica en Ravuniv](escritura/Ravuniv_ejemplo.svg)
 
 ---
 

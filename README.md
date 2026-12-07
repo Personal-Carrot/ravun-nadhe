@@ -16,14 +16,14 @@ Este repositorio reúne la documentación de **Ravun Nadhe** («Canto Claro»), 
 | Archivo / carpeta | Descripción |
 |---|---|
 | [`GRAMATICA.md`](GRAMATICA.md) | Documento principal. Fonología, acento, sintaxis y prosodia, morfología verbal y nominal, sistema numérico, léxico, subordinación, comparación, deixis y apéndices. |
-| [`escritura/`](escritura/) | Escritura *Ravuniv*: `aura_script_v4.svg` (lámina completa de referencia) y `aura_ejemplo.svg` (muestra caligráfica). |
+| [`escritura/`](escritura/) | Escritura *Ravuniv*: `Ravuniv_script_v4.svg` (lámina completa de referencia) y `Ravuniv_ejemplo.svg` (muestra caligráfica). |
 | [`referencia/`](referencia/) | Diccionario y glosario en construcción. Por ahora, el léxico vivo está en `GRAMATICA.md`. |
 | [`cambios/`](cambios/) | Historial de revisiones y estado de la beta. |
 
 ## Por dónde empezar
 
 1. Lee [`GRAMATICA.md`](GRAMATICA.md).
-2. Revisa la escritura *Ravuniv* en [`escritura/aura_script_v4.svg`](escritura/aura_script_v4.svg).
+2. Revisa la escritura *Ravuniv* en [`escritura/Ravuniv_script_v4.svg`](escritura/Ravuniv_script_v4.svg).
 3. Consulta los pendientes en el Apéndice B de la gramática.
 
 ## Escritura
