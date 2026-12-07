@@ -2,7 +2,7 @@
 
 **Versión:** v2.9-beta — documento de referencia · **Última revisión:** 2026-12-07 · Historial en [`cambios/HISTORIAL.md`](cambios/HISTORIAL.md).
 
-> **Beta.** Documento de referencia abierto. La gramática y la escritura *Aura* siguen en desarrollo; se publican para revisión y uso provisional, no como versión definitiva.
+> **Beta.** Documento de referencia abierto. La gramática y la escritura *Ravuniv* siguen en desarrollo; se publican para revisión y uso provisional, no como versión definitiva.
 
 **Ravun Nadhe** ("Canto Claro") es la lengua de **Liavar** ("Tierra de Luz"), cuyo nombre formal y ceremonial es **Neval Liavnadhe adh Liavon** ("El Valle Dorado del Sol"). Es una lengua de sílaba abierta, fuertemente melódica, de morfología mayormente analítica (partículas libres antes que afijos soldados), hablada por una cultura de caballería, luz y canto.
 
@@ -986,9 +986,9 @@ Subfamilia de §12.5 organizada como **escala continua** (no lista plana), paral
 
 ---
 
-## 15. Escritura Aura (beta)
+## 15. Escritura Ravuniv (beta)
 
-Liavar cuenta con una escritura propia, **Aura Script v4.0**, diseñada después de la gramática y todavía en beta. No deriva del cuadrantal de Kravkhel: es una cursiva ornamental, pensada para la elegancia visual y la tradición cantada antes que para la función burocrática.
+Liavar cuenta con una escritura propia, **Ravuniv**, diseñada después de la gramática y todavía en beta. No deriva del cuadrantal de Kravkhel: es una cursiva ornamental, pensada para la elegancia visual y la tradición cantada antes que para la función burocrática.
 
 **Principios de la lámina de referencia:**
 
@@ -1048,13 +1048,13 @@ Nota cómo algunas raíces casi no divergen (*threl*, *drev* — ya terminaban e
 
 **Sistema numérico:** los cardinales base (*Il, Dar, Thur, Kar, Vreghe*) heredan solo la motivación de base 5 del protolenguaje — el aparato de verificación de Kravkhel (prefijos de jerarquía, eco de confirmación) es invención exclusiva de Kravkhel, respuesta a su escasez de recursos, y no se hereda en absoluto. Los apodos de magnitud (*Eskũ, Thuv, Dranedhe*, §6.3) sí son préstamos administrativos directos, transformados por las leyes de sonido regulares.
 
-**Sistema de escritura:** **Aura Script v4.0** (ver §15). No es una adaptación del cuadrantal de Kravkhel: es una forma cursiva y ornamental propia, pensada para elegancia visual antes que función burocrática. Sigue en beta: la lámina es la referencia, pero el sistema aún no se considera canónico.
+**Sistema de escritura:** **Ravuniv** (ver §15). No es una adaptación del cuadrantal de Kravkhel: es una forma cursiva y ornamental propia, pensada para elegancia visual antes que función burocrática. Sigue en beta: la lámina es la referencia, pero el sistema aún no se considera canónico.
 
 ---
 
 ## Apéndice B — Pendientes
 
-- Escritura *Aura*: validar la lámina v4.0, cerrar variantes y llevarla al uso corriente (ver §15).
+- Escritura *Ravuniv*: validar la lámina v4.0, cerrar variantes y llevarla al uso corriente (ver §15).
 - Falsos amigos: cognados con significado divergente entre Kravkhel y Ravun Nadhe.
 - Ampliar el léxico general a más dominios (materiales, tiempo, parentesco).
 - ~~Ambigüedad de alcance entre *ethol* y *mek*~~ — resuelto por posición Tópico/Comentario, ver §4.5.

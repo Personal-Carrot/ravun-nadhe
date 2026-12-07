@@ -9,26 +9,26 @@ Este repositorio reúne la documentación de **Ravun Nadhe** («Canto Claro»), 
 
 - **Versión:** v2.9-beta (2026-12-07)
 - **Autor:** Personal-Carrot (alias VDcaldran · JustAWriter)
-- **Estado:** beta abierta. La gramática y la escritura *Aura* siguen en desarrollo; se publican para revisión y uso provisional.
+- **Estado:** beta abierta. La gramática y la escritura *Ravuniv* siguen en desarrollo; se publican para revisión y uso provisional.
 
 ## Contenido
 
 | Archivo / carpeta | Descripción |
 |---|---|
 | [`GRAMATICA.md`](GRAMATICA.md) | Documento principal. Fonología, acento, sintaxis y prosodia, morfología verbal y nominal, sistema numérico, léxico, subordinación, comparación, deixis y apéndices. |
-| [`escritura/`](escritura/) | Escritura *Aura*: `aura_script_v4.svg` (lámina completa de referencia) y `aura_ejemplo.svg` (muestra caligráfica). |
+| [`escritura/`](escritura/) | Escritura *Ravuniv*: `aura_script_v4.svg` (lámina completa de referencia) y `aura_ejemplo.svg` (muestra caligráfica). |
 | [`referencia/`](referencia/) | Diccionario y glosario en construcción. Por ahora, el léxico vivo está en `GRAMATICA.md`. |
 | [`cambios/`](cambios/) | Historial de revisiones y estado de la beta. |
 
 ## Por dónde empezar
 
 1. Lee [`GRAMATICA.md`](GRAMATICA.md).
-2. Revisa la escritura *Aura* en [`escritura/aura_script_v4.svg`](escritura/aura_script_v4.svg).
+2. Revisa la escritura *Ravuniv* en [`escritura/aura_script_v4.svg`](escritura/aura_script_v4.svg).
 3. Consulta los pendientes en el Apéndice B de la gramática.
 
 ## Escritura
 
-**Aura Script v4.0** es una cursiva ornamental propia, no una adaptación del cuadrantal de Kravkhel. La lámina de referencia está en [`escritura/`](escritura/). El sistema sigue en beta: la lámina es la referencia vigente, pero el uso continuo y las variantes aún no se consideran canónicos.
+**Ravuniv** es una cursiva ornamental propia, no una adaptación del cuadrantal de Kravkhel. La lámina de referencia está en [`escritura/`](escritura/). El sistema sigue en beta: la lámina es la referencia vigente, pero el uso continuo y las variantes aún no se consideran canónicos.
 
 ## Licencia y atribución
 
