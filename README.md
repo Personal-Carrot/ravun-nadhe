@@ -7,7 +7,7 @@ Lengua de **Liavar** — «Canto Claro», caballería, luz y canto.
 
 Este repositorio reúne la documentación de **Ravun Nadhe** («Canto Claro»), la lengua de **Liavar** («Tierra de Luz»), una cultura de caballería, luz y canto. Se publica como **beta**: un documento de referencia abierto, no una versión definitiva.
 
-- **Versión:** v2.9-beta (2026-12-07)
+- **Versión:** v2.10-beta (2026-12-13)
 - **Autor:** Personal-Carrot (alias VDcaldran · JustAWriter)
 - **Estado:** beta abierta. La gramática y la escritura *Ravuniv* siguen en desarrollo; se publican para revisión y uso provisional.
 
@@ -36,7 +36,7 @@ El contenido de este repositorio se distribuye bajo la licencia [**Creative Comm
 
 El texto legal completo está en [`LICENSE`](LICENSE).
 
-> **Atribución sugerida:** «Ravun Nadhe, lengua de Liavar, v2.9-beta, por Personal-Carrot (VDcaldran / JustAWriter) — publicado bajo CC BY-SA 4.0».
+> **Atribución sugerida:** «Ravun Nadhe, lengua de Liavar, v2.10-beta, por Personal-Carrot (VDcaldran / JustAWriter) — publicado bajo CC BY-SA 4.0».
 
 ---
 

@@ -1,6 +1,6 @@
 # Ravun Nadhe
 
-**Versión:** v2.9-beta — documento de referencia · **Última revisión:** 2026-12-07 · Historial en [`cambios/HISTORIAL.md`](cambios/HISTORIAL.md).
+**Versión:** v2.10-beta — documento de referencia · **Última revisión:** 2026-12-13 · Historial en [`cambios/HISTORIAL.md`](cambios/HISTORIAL.md).
 
 > **Beta.** Documento de referencia abierto. La gramática y la escritura *Ravuniv* siguen en desarrollo; se publican para revisión y uso provisional, no como versión definitiva.
 
@@ -470,6 +470,8 @@ En una sociedad de ferias y competencia, el primer al tercer puesto tienen forma
 | **Nevora** | Leyenda, memoria perdurable |
 | **Thel** | Consejo, asamblea |
 | **Mira** | Medida, comparación, reconocimiento más allá de las fronteras |
+
+**Nota — *Etholvoran*:** los liavar llaman *Etholvoran* («sin juramento», de *ethol* negador + *Voran*) a los taurvahn de forma despectiva: un pueblo que no jura, que teje y sobrevive en vez de comprometerse. El préstamo vaerakai *foran* («juramento falso») nace de ese mismo *Voran*, con la mutación v→f que en Vaerakai marca ajenidad u hostilidad.
 
 ### 7.2 Escalera de títulos — de lo mundano a lo legendario
 
